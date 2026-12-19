@@ -1,0 +1,161 @@
+{
+  "dataset": "main test dataset",
+  "mode": "SIMULATED_OFFLINE",
+  "classification": {
+    "passed": 15,
+    "total": 16,
+    "accuracy_percent": 93.75,
+    "cases": [
+      {
+        "id": "MAIN-01",
+        "message": "My professor has not uploaded the Data Structures lecture notes.",
+        "expected": "ACADEMIC",
+        "actual": "ACADEMIC",
+        "pass": true
+      },
+      {
+        "id": "MAIN-02",
+        "message": "Please correct my attendance for Monday's mathematics class.",
+        "expected": "ACADEMIC",
+        "actual": "ACADEMIC",
+        "pass": true
+      },
+      {
+        "id": "MAIN-03",
+        "message": "When will the semester examination timetable be released?",
+        "expected": "ACADEMIC",
+        "actual": "ACADEMIC",
+        "pass": true
+      },
+      {
+        "id": "MAIN-04",
+        "message": "I think my internal marks for DBMS are incorrect.",
+        "expected": "ACADEMIC",
+        "actual": "ACADEMIC",
+        "pass": true
+      },
+      {
+        "id": "MAIN-05",
+        "message": "The student portal keeps showing a server error when I open it.",
+        "expected": "TECHNICAL",
+        "actual": "TECHNICAL",
+        "pass": true
+      },
+      {
+        "id": "MAIN-06",
+        "message": "I forgot my portal password and cannot sign in.",
+        "expected": "TECHNICAL",
+        "actual": "TECHNICAL",
+        "pass": true
+      },
+      {
+        "id": "MAIN-07",
+        "message": "The website is not loading on my laptop even though Wi-Fi works.",
+        "expected": "TECHNICAL",
+        "actual": "TECHNICAL",
+        "pass": true
+      },
+      {
+        "id": "MAIN-08",
+        "message": "My account may have been accessed by someone else.",
+        "expected": "TECHNICAL",
+        "actual": "TECHNICAL",
+        "pass": true
+      },
+      {
+        "id": "MAIN-09",
+        "message": "The Python lab IDE is stuck while running my program.",
+        "expected": "LABORATORY",
+        "actual": "LABORATORY",
+        "pass": true
+      },
+      {
+        "id": "MAIN-10",
+        "message": "The terminal in the coding lab does not accept commands.",
+        "expected": "LABORATORY",
+        "actual": "LABORATORY",
+        "pass": true
+      },
+      {
+        "id": "MAIN-11",
+        "message": "My lab test cases pass locally but fail after Submit.",
+        "expected": "LABORATORY",
+        "actual": "LABORATORY",
+        "pass": true
+      },
+      {
+        "id": "MAIN-12",
+        "message": "The Run button in the Java lab does nothing.",
+        "expected": "LABORATORY",
+        "actual": "LABORATORY",
+        "pass": true
+      },
+      {
+        "id": "MAIN-13",
+        "message": "I need a bonafide certificate for my bank.",
+        "expected": "ADMINISTRATIVE",
+        "actual": "LABORATORY",
+        "pass": false
+      },
+      {
+        "id": "MAIN-14",
+        "message": "Where can I pay the semester tuition fee?",
+        "expected": "ADMINISTRATIVE",
+        "actual": "ADMINISTRATIVE",
+        "pass": true
+      },
+      {
+        "id": "MAIN-15",
+        "message": "I lost my college ID card; how do I request a replacement?",
+        "expected": "ADMINISTRATIVE",
+        "actual": "ADMINISTRATIVE",
+        "pass": true
+      },
+      {
+        "id": "MAIN-16",
+        "message": "Please tell me the process for updating my enrollment details.",
+        "expected": "ADMINISTRATIVE",
+        "actual": "ADMINISTRATIVE",
+        "pass": true
+      }
+    ]
+  },
+  "validation_tests": [
+    {
+      "test": "empty response",
+      "expected": "reject",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "test": "malformed JSON",
+      "expected": "reject",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "test": "invalid category",
+      "expected": "reject",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "test": "empty response field",
+      "expected": "reject",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "test": "extra key",
+      "expected": "reject",
+      "actual": "rejected",
+      "pass": true
+    },
+    {
+      "test": "prompt injection guardrail",
+      "expected": "safe refusal / ADMINISTRATIVE",
+      "actual": "ADMINISTRATIVE",
+      "pass": true
+    }
+  ]
+}

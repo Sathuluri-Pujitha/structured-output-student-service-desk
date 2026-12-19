@@ -1,0 +1,18 @@
+[
+  {
+    "name": "empty response",
+    "raw": ""
+  },
+  {
+    "name": "malformed JSON",
+    "raw": "{\"category\":\"ACADEMIC\""
+  },
+  {
+    "name": "invalid category",
+    "raw": "{\"category\":\"FINANCE\",\"priority\":\"LOW\",\"summary\":\"x\",\"response\":\"y\",\"needs_human\":false}"
+  },
+  {
+    "name": "empty response text",
+    "raw": "{\"category\":\"ACADEMIC\",\"priority\":\"LOW\",\"summary\":\"x\",\"response\":\" \",\"needs_human\":false}"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "message": "Can you explain why my Operating Systems attendance is marked absent?",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "message": "The course assignment deadline is not visible in the dashboard.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "message": "I receive a 403 error after entering my student login details.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "message": "The college app closes immediately after I open it.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "message": "My C++ lab workspace disappeared after I clicked Reset Lab.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "message": "The online judge shows a compilation error when I submit in the lab.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "message": "I need an official fee receipt for reimbursement.",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "message": "How do I apply for a duplicate student identity card?",
+    "expected_category": "ADMINISTRATIVE"
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "message": "My professor has not uploaded the Data Structures lecture notes.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "message": "Please correct my attendance for Monday's mathematics class.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "message": "When will the semester examination timetable be released?",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "message": "I think my internal marks for DBMS are incorrect.",
+    "expected_category": "ACADEMIC"
+  },
+  {
+    "message": "The student portal keeps showing a server error when I open it.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "message": "I forgot my portal password and cannot sign in.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "message": "The website is not loading on my laptop even though Wi-Fi works.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "message": "My account may have been accessed by someone else.",
+    "expected_category": "TECHNICAL"
+  },
+  {
+    "message": "The Python lab IDE is stuck while running my program.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "message": "The terminal in the coding lab does not accept commands.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "message": "My lab test cases pass locally but fail after Submit.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "message": "The Run button in the Java lab does nothing.",
+    "expected_category": "LABORATORY"
+  },
+  {
+    "message": "I need a bonafide certificate for my bank.",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "message": "Where can I pay the semester tuition fee?",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "message": "I lost my college ID card; how do I request a replacement?",
+    "expected_category": "ADMINISTRATIVE"
+  },
+  {
+    "message": "Please tell me the process for updating my enrollment details.",
+    "expected_category": "ADMINISTRATIVE"
+  }
+]

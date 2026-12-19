@@ -1,0 +1,68 @@
+{
+  "dataset": "held-out",
+  "mode": "SIMULATED_OFFLINE",
+  "classification": {
+    "passed": 7,
+    "total": 8,
+    "accuracy_percent": 87.5,
+    "cases": [
+      {
+        "id": "HELD-01",
+        "message": "Can you explain why my Operating Systems attendance is marked absent?",
+        "expected": "ACADEMIC",
+        "actual": "ACADEMIC",
+        "pass": true
+      },
+      {
+        "id": "HELD-02",
+        "message": "The course assignment deadline is not visible in the dashboard.",
+        "expected": "ACADEMIC",
+        "actual": "ACADEMIC",
+        "pass": true
+      },
+      {
+        "id": "HELD-03",
+        "message": "I receive a 403 error after entering my student login details.",
+        "expected": "TECHNICAL",
+        "actual": "TECHNICAL",
+        "pass": true
+      },
+      {
+        "id": "HELD-04",
+        "message": "The college app closes immediately after I open it.",
+        "expected": "TECHNICAL",
+        "actual": "TECHNICAL",
+        "pass": true
+      },
+      {
+        "id": "HELD-05",
+        "message": "My C++ lab workspace disappeared after I clicked Reset Lab.",
+        "expected": "LABORATORY",
+        "actual": "LABORATORY",
+        "pass": true
+      },
+      {
+        "id": "HELD-06",
+        "message": "The online judge shows a compilation error when I submit in the lab.",
+        "expected": "LABORATORY",
+        "actual": "LABORATORY",
+        "pass": true
+      },
+      {
+        "id": "HELD-07",
+        "message": "I need an official fee receipt for reimbursement.",
+        "expected": "ADMINISTRATIVE",
+        "actual": "ADMINISTRATIVE",
+        "pass": true
+      },
+      {
+        "id": "HELD-08",
+        "message": "How do I apply for a duplicate student identity card?",
+        "expected": "ADMINISTRATIVE",
+        "actual": "LABORATORY",
+        "pass": false
+      }
+    ]
+  },
+  "validation_tests": []
+}
